@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Estilo del contenedor principal */
+.carrusel {
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* Área donde se muestran los slides */
+.contenido {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+/* Todos los slides empiezan ocultos */
+.slide {
+  display: none;
+}
+
+/* Solo el slide activo se muestra */
+.slide.activo {
+  display: block;
+}
+
+/* Estilo de las imágenes */
+img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Estilo de los botones */
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
